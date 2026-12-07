@@ -100,6 +100,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Alinta Energy Agentic Access](https://apis.io/agentic-access/alinta-energy/alinta-energy-agentic-access/)
 
+#### JSON Schema (19)
+
+The data models the API reads and writes.
+
+- [EnergyAccountDetailResponseV4](https://apis.io/schemas/alinta-energy/alinta-energy-energy-account-detail-response-v4/)
+- [EnergyAccountListResponseV2](https://apis.io/schemas/alinta-energy/alinta-energy-energy-account-list-response-v2/)
+- [EnergyBalanceListResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-balance-list-response/)
+- [EnergyBalanceResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-balance-response/)
+- [EnergyBillingListResponseV3](https://apis.io/schemas/alinta-energy/alinta-energy-energy-billing-list-response-v3/)
+- [EnergyConcessionsResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-concessions-response/)
+- [EnergyDerDetailResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-der-detail-response/)
+- [EnergyDerListResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-der-list-response/)
+- [EnergyInvoiceListResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-invoice-list-response/)
+- [EnergyPaymentScheduleResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-payment-schedule-response/)
+- [EnergyPlanListResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-plan-list-response/)
+- [EnergyPlanResponseV3](https://apis.io/schemas/alinta-energy/alinta-energy-energy-plan-response-v3/)
+- [EnergyServicePointDetailResponseV2](https://apis.io/schemas/alinta-energy/alinta-energy-energy-service-point-detail-response-v2/)
+- [EnergyServicePointListResponseV2](https://apis.io/schemas/alinta-energy/alinta-energy-energy-service-point-list-response-v2/)
+- [EnergyUsageListResponse](https://apis.io/schemas/alinta-energy/alinta-energy-energy-usage-list-response/)
+- [ResponseCommonCustomer](https://apis.io/schemas/alinta-energy/alinta-energy-response-common-customer/)
+- [ResponseCommonCustomerDetailV2](https://apis.io/schemas/alinta-energy/alinta-energy-response-common-customer-detail-v2/)
+- [ResponseCommonDiscoveryStatus](https://apis.io/schemas/alinta-energy/alinta-energy-response-common-discovery-status/)
+- [ResponseDiscoveryOutagesList](https://apis.io/schemas/alinta-energy/alinta-energy-response-discovery-outages-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Alinta Energy Context](https://apis.io/jsonld/alinta-energy/alinta-energy-context/)
+
 #### Collections (2)
 
 Postman and Open Collection request collections.
@@ -113,6 +143,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Alinta Energy Cds Common Api Overlay](https://apis.io/overlays/alinta-energy/alinta-energy-cds-common-api-overlay/)
 - [Alinta Energy Cds Energy Api Overlay](https://apis.io/overlays/alinta-energy/alinta-energy-cds-energy-api-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alinta Energy API Rules](https://apis.io/rules/alinta-energy/alinta-energy-rules/)
 
 #### Security (2)
 
